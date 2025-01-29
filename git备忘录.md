@@ -104,10 +104,10 @@ git add .
 git commit -m "Initial commit or your commit message"
 
 # 设置分支为 main（或 master，根据你的仓库分支名称）
-git branch -M main
+git branch -M master
 
 # 推送到远程仓库
-git push -u origin main
+git push -u origin master
 ```
 ### 注意事项
 确认分支名称： 如果远程仓库的默认分支不是 main，需要根据远程仓库的分支名称替换。
