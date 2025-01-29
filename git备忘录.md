@@ -161,7 +161,8 @@ git log origin/master --oneline
 git push origin master --force
 ```
 
-## 更新之前上传的文件夹中的部分文件
+## 更新
+更新之前上传的文件夹中的部分文件
 要更新 GitHub 仓库中的文件，你需要按照以下步骤操作：
 
 ### 更新 GitHub 仓库的流程
@@ -230,3 +231,26 @@ git push origin master --force
 提交更改 ➝ `git commit -m "更新说明"`
 拉取远程代码（避免冲突） ➝ `git pull origin master --rebase`
 推送到 GitHub ➝ `git push origin master`
+
+## 克隆 GitHub 仓库
+### HTTPS
+方式 1：使用 HTTPS（需要输入 GitHub 账号密码或 Token）
+```sh
+git clone https://github.com/zhangyufan123/MPP.git
+```
+如果 GitHub 开启了双因素认证，你需要使用 GitHub Personal Access Token 代替密码。
+### SSH
+方式 2：使用 SSH（推荐）
+如果你已经在 Cirrus 服务器上配置了 SSH Key 并添加到 GitHub：
+```sh
+git clone git@github.com:zhangyufan123/MPP.git
+```
+### 同步
+同步最新代码
+如果仓库已经存在，而你想获取最新更新：
+```sh
+git pull origin master
+```
+```sh
+git pull origin master --rebase
+```
