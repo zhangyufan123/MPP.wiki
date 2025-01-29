@@ -1,5 +1,6 @@
 ## 前提条件
-### 安装 Git：确保服务器上已经安装了 Git。如果没有，使用以下命令安装：
+### 安装 Git：
+确保服务器上已经安装了 Git。如果没有，使用以下命令安装：
 ```sh
 sudo apt update
 sudo apt install git
