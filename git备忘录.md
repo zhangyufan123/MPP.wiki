@@ -47,7 +47,8 @@ git branch -M main  # 如果分支是 main
 git push -u origin main
 ```
 
-## 通过 VSCode 使用 Cirrus 连接操作
+## VSCode
+通过 VSCode 使用 Cirrus 连接操作
 ### 连接到服务器：
 打开 VSCode 并安装 `Remote - SSH` 插件。
 配置 SSH 主机，在 `~/.ssh/config` 中添加服务器信息：
