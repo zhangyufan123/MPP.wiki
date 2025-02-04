@@ -8,6 +8,7 @@ block Same as vector, but space between blocks can vary. Same as indexed block, 
 Same as indexed, but datatypes can vary.
 ### [Extent](https://github.com/zhangyufan123/MPP/wiki/Extent)
 ### [运算符](https://github.com/zhangyufan123/MPP/wiki/%E8%BF%90%E7%AE%97%E7%AC%A6)
+### [通信与同步](https://github.com/zhangyufan123/MPP/wiki/%E6%95%B0%E6%8D%AE%E9%80%9A%E4%BF%A1-%E5%92%8C-%E5%90%8C%E6%AD%A5)
 ***
 相关练习[code](https://github.com/zhangyufan123/MPP/tree/master/Provided)
 ***
